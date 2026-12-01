@@ -120,6 +120,10 @@ agenda-eventos-wp/
 - [ ] Internacionalização (`__()` / `esc_html__()` com o text domain já declarado)
 - [ ] Rotina de desinstalação (remover opções e capabilities)
 
+## 🧭 Contexto
+
+Plugin criado por mim para uso em produção. Esta versão pública foi revisada e ampliada com assistência de IA (testes, documentação e reforços de segurança).
+
 ---
 
 Desenvolvido por [Lygia Teixeira](https://github.com/lygia-teixeira) · Licença [GPL-2.0-or-later](LICENSE)
